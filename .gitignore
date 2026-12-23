@@ -1,0 +1,5 @@
+# No publicar exportaciones con conexiones, secretos o datos personales
+.env
+*.secret
+*.key
+credentials.*
